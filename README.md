@@ -1,42 +1,83 @@
-<h1 align="center">Hi 👋, I'm Pavan Nayak </h1>
-
-BCA Student | Aspiring Software Engineer | Learning Backend Development & Programming 🚀
-
-
-## 🌐 Socials:
-[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/pavannayak_16) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/pavan-nayak-a34574372) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:pavannayak1087@gmail.com) 
-
-# 💻 Tech Stack:
-![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=flat&logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=flat&logo=css3&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=flat&logo=python&logoColor=ffdd54)
+<!-- Top Wave Banner -->
+<img src="https://vercel.app👋,%20I'm%20Pavan%20Nayak&fontSize=42&fontColor=fff&animation=twinkling&fontAlignY=35" width="100%"/>
 
 <div align="center">
-  <h1>Hi 👋, I'm Pavan Nayak</h1>
-  <a href="https://git.io">
-    <img src="https://herokuapp.com" alt="Typing SVG" />
-  </a>
+
+[![Typing SVG](https://demolab.com)](https://git.io)
+
+![Profile Views](https://komarev.com)
+[![GitHub followers](https://shields.io)](https://github.com)
+
 </div>
 
 ---
 
 ### 👨‍💻 About Me
-- 🎓 Pursuing **BCA** and building a strong foundation in programming.
-- 🌱 Currently diving deep into **Backend Development** and **Python**.
-- 💡 Always open to collaborating on beginner-friendly open-source projects.
+- 🎓 Pursuing **Bachelor of Computer Applications (BCA)** and building a strong foundation in computer science.
+- 🌱 Currently diving deep into **Backend Development, Python & Databases**.
+- 🛠️ Exploring **REST APIs, Git workflows, and clean coding practices**.
+- 🤝 Always open to collaborating on beginner-friendly open-source projects and hackathons.
+- ⚡ Fun fact: *I believe every great software engineer started with a simple "Hello World!"*
 
-### 🌐 Socials
-[![Instagram](https://shields.io)]([https://instagram.com/pavannayak_16]) 
-[![LinkedIn](https://shields.io)](YOUR_LINKEDIN_LINK)
-[![Email](https://shields.io)](mailto:YOUR_EMAIL)
+---
 
-### 💻 Tech Stack
+### 🌐 Connect With Me
+<div align="center">
+
+[![Instagram](https://shields.io)](https://instagram.com)
+[![LinkedIn](https://shields.io)](https://linkedin.com)
+[![Email](https://shields.io)](https://google.com)
+
+</div>
+
+---
+
+### 💻 Tech Stack & Tools
+<div align="center">
+
+**Languages & Web:**  
 ![Python](https://shields.io)
 ![HTML5](https://shields.io)
 ![CSS3](https://shields.io)
-![Git](https://shields.io)
+![C](https://shields.io)
 
-### 📊 GitHub Stats
-<div align="center">
-  <img src="https://vercel.app" height="165" />
-  <img src="https://vercel.app" height="165" />
+**Tools & Platforms:**  
+![Git](https://shields.io)
+![GitHub](https://shields.io)
+![VS Code](https://shields.io)
+
 </div>
 
+---
+
+### 📊 GitHub Analytics & Streak
+<div align="center">
+
+![Pavan's GitHub stats](https://vercel.app)
+
+![GitHub Streak](https://demolab.com)
+
+![Top Langs](https://vercel.app)
+
+</div>
+
+---
+
+### 📈 Contribution Activity Graph
+<div align="center">
+
+[![Pavan's github activity graph](https://vercel.app)](https://github.com)
+
+</div>
+
+---
+
+### 💭 Dev Quote
+<div align="center">
+
+![Quotes](https://vercel.app)
+
+</div>
+
+<!-- Bottom Wave Banner -->
+<img src="https://vercel.app" width="100%"/>
