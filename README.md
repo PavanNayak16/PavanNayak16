@@ -9,4 +9,34 @@ BCA Student | Aspiring Software Engineer | Learning Backend Development & Progra
 # 💻 Tech Stack:
 ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=flat&logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=flat&logo=css3&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=flat&logo=python&logoColor=ffdd54)
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+<div align="center">
+  <h1>Hi 👋, I'm Pavan Nayak</h1>
+  <a href="https://git.io">
+    <img src="https://herokuapp.com" alt="Typing SVG" />
+  </a>
+</div>
+
+---
+
+### 👨‍💻 About Me
+- 🎓 Pursuing **BCA** and building a strong foundation in programming.
+- 🌱 Currently diving deep into **Backend Development** and **Python**.
+- 💡 Always open to collaborating on beginner-friendly open-source projects.
+
+### 🌐 Socials
+[![Instagram](https://shields.io)](YOUR_INSTAGRAM_LINK)
+[![LinkedIn](https://shields.io)](YOUR_LINKEDIN_LINK)
+[![Email](https://shields.io)](mailto:YOUR_EMAIL)
+
+### 💻 Tech Stack
+![Python](https://shields.io)
+![HTML5](https://shields.io)
+![CSS3](https://shields.io)
+![Git](https://shields.io)
+
+### 📊 GitHub Stats
+<div align="center">
+  <img src="https://vercel.app" height="165" />
+  <img src="https://vercel.app" height="165" />
+</div>
+
