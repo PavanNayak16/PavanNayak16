@@ -1,83 +1,51 @@
-<!-- Top Wave Banner -->
-<img src="https://vercel.app👋,%20I'm%20Pavan%20Nayak&fontSize=42&fontColor=fff&animation=twinkling&fontAlignY=35" width="100%"/>
-
 <div align="center">
 
-[![Typing SVG](https://demolab.com)](https://git.io)
+# Hi 👋, I'm Pavan Nayak
+### 🎓 BCA Student | 💻 Aspiring Software Engineer | 🚀 Backend Developer
 
-![Profile Views](https://komarev.com)
-[![GitHub followers](https://shields.io)](https://github.com)
+*Building clean code, learning backend architecture, and turning ideas into reality.*
+
+---
+
+### 🌐 Connect With Me
+
+[![Instagram](https://shields.io)](https://instagram.com)
+[![LinkedIn](https://shields.io)](https://linkedin.com)
+[![Gmail](https://shields.io)](mailto:pavannayak1087@gmail.com)
 
 </div>
 
 ---
 
 ### 👨‍💻 About Me
-- 🎓 Pursuing **Bachelor of Computer Applications (BCA)** and building a strong foundation in computer science.
-- 🌱 Currently diving deep into **Backend Development, Python & Databases**.
-- 🛠️ Exploring **REST APIs, Git workflows, and clean coding practices**.
-- 🤝 Always open to collaborating on beginner-friendly open-source projects and hackathons.
-- ⚡ Fun fact: *I believe every great software engineer started with a simple "Hello World!"*
 
----
-
-### 🌐 Connect With Me
-<div align="center">
-
-[![Instagram](https://shields.io)](https://instagram.com)
-[![LinkedIn](https://shields.io)](https://linkedin.com)
-[![Email](https://shields.io)](https://google.com)
-
-</div>
+* 🎓 Currently pursuing **Bachelor of Computer Applications (BCA)**.
+* 🌱 Learning **Backend Development, Python, and Databases**.
+* 🛠️ Exploring **REST APIs, Git workflows, and problem-solving**.
+* 🤝 Open to collaborating on beginner-friendly projects and hackathons.
+* ⚡ Fun fact: *Every great software engineer started with a simple `"Hello World!"`*
 
 ---
 
 ### 💻 Tech Stack & Tools
-<div align="center">
 
-**Languages & Web:**  
-![Python](https://shields.io)
-![HTML5](https://shields.io)
-![CSS3](https://shields.io)
-![C](https://shields.io)
-
-**Tools & Platforms:**  
-![Git](https://shields.io)
-![GitHub](https://shields.io)
-![VS Code](https://shields.io)
-
-</div>
+| Category | Technologies |
+| :--- | :--- |
+| **Languages** | `Python` • `C` • `SQL` |
+| **Web Development** | `HTML5` • `CSS3` |
+| **Tools & Platforms** | `Git` • `GitHub` • `VS Code` |
 
 ---
 
-### 📊 GitHub Analytics & Streak
-<div align="center">
+### 🏆 GitHub Highlights & Activity
 
-![Pavan's GitHub stats](https://vercel.app)
-
-![GitHub Streak](https://demolab.com)
-
-![Top Langs](https://vercel.app)
-
-</div>
+* 🔥 **Focus Area:** Backend Logic, Data Structures & Web Fundamentals
+* 📂 **Repositories:** [Explore my public & pinned projects here](https://github.com)
+* 📈 **Contributions:** Active learner building consistent coding habits every week.
 
 ---
 
-### 📈 Contribution Activity Graph
 <div align="center">
-
-[![Pavan's github activity graph](https://vercel.app)](https://github.com)
-
+  <b>Thanks for visiting my profile! ⭐️ Feel free to connect!</b>
 </div>
 
----
-
-### 💭 Dev Quote
-<div align="center">
-
-![Quotes](https://vercel.app)
-
-</div>
-
-<!-- Bottom Wave Banner -->
-<img src="https://vercel.app" width="100%"/>
