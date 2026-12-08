@@ -24,7 +24,7 @@ BCA Student | Aspiring Software Engineer | Learning Backend Development & Progra
 - 💡 Always open to collaborating on beginner-friendly open-source projects.
 
 ### 🌐 Socials
-[![Instagram](https://shields.io)](YOUR_INSTAGRAM_LINK)
+[![Instagram](https://shields.io)]([YOUR_INSTAGRAM_LINK](https://instagram.com/pavannayak_16))
 [![LinkedIn](https://shields.io)](YOUR_LINKEDIN_LINK)
 [![Email](https://shields.io)](mailto:YOUR_EMAIL)
 
