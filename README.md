@@ -1,51 +1,39 @@
-<div align="center">
+<h1 align="center">Hi 👋, I'm Pavan Nayak</h1>
+<h3 align="center">A passionate BCA Student & Aspiring Backend Developer from India 🇮🇳</h3>
 
-# Hi 👋, I'm Pavan Nayak
-### 🎓 BCA Student | 💻 Aspiring Software Engineer | 🚀 Backend Developer
+<p align="left"> <img src="https://komarev.com" alt="PavanNayak16" /> </p>
 
-*Building clean code, learning backend architecture, and turning ideas into reality.*
+- 🌱 I’m currently learning **Backend Development, Python & Databases**
 
----
+- 👨‍💻 All of my projects are available at [GitHub Repositories](https://github.com)
 
-### 🌐 Connect With Me
+- 💬 Ask me about **Python, HTML, CSS, and C Programming**
 
-[![Instagram](https://shields.io)](https://instagram.com)
-[![LinkedIn](https://shields.io)](https://linkedin.com)
-[![Gmail](https://shields.io)](mailto:pavannayak1087@gmail.com)
+- 📫 How to reach me **pavannayak1087@gmail.com**
 
-</div>
+- ⚡ Fun fact **I love turning coffee and logic into clean backend code!**
 
----
+<h3 align="left">Connect with me:</h3>
+<p align="left">
+<a href="https://instagram.com" target="blank"><img align="center" src="https://shields.io" alt="Instagram" /></a>
+<a href="https://linkedin.com" target="blank"><img align="center" src="https://shields.io" alt="LinkedIn" /></a>
+<a href="mailto:pavannayak1087@gmail.com" target="blank"><img align="center" src="https://shields.io" alt="Gmail" /></a>
+</p>
 
-### 👨‍💻 About Me
+<h3 align="left">GitHub Stats:</h3>
+<p><img align="center" src="https://herokuapp.com&" alt="PavanNayak16" /></p>
 
-* 🎓 Currently pursuing **Bachelor of Computer Applications (BCA)**.
-* 🌱 Learning **Backend Development, Python, and Databases**.
-* 🛠️ Exploring **REST APIs, Git workflows, and problem-solving**.
-* 🤝 Open to collaborating on beginner-friendly projects and hackathons.
-* ⚡ Fun fact: *Every great software engineer started with a simple `"Hello World!"`*
-
----
-
-### 💻 Tech Stack & Tools
-
-| Category | Technologies |
-| :--- | :--- |
-| **Languages** | `Python` • `C` • `SQL` |
-| **Web Development** | `HTML5` • `CSS3` |
-| **Tools & Platforms** | `Git` • `GitHub` • `VS Code` |
-
----
-
-### 🏆 GitHub Highlights & Activity
-
-* 🔥 **Focus Area:** Backend Logic, Data Structures & Web Fundamentals
-* 📂 **Repositories:** [Explore my public & pinned projects here](https://github.com)
-* 📈 **Contributions:** Active learner building consistent coding habits every week.
-
----
-
-<div align="center">
-  <b>Thanks for visiting my profile! ⭐️ Feel free to connect!</b>
-</div>
-
+<h3 align="left">Languages and Tools:</h3>
+<p align="left">
+  <img src="https://shields.io" alt="C" />
+  <img src="https://shields.io" alt="Python" />
+  <img src="https://shields.io" alt="HTML5" />
+  <img src="https://shields.io" alt="CSS3" />
+  <img src="https://shields.io" alt="MySQL" />
+  <img src="https://shields.io" alt="Django" />
+  <img src="https://shields.io" alt="Flask" />
+  <img src="https://shields.io" alt="Git" />
+  <img src="https://shields.io" alt="GitHub" />
+  <img src="https://shields.io" alt="VS Code" />
+  <img src="https://shields.io" alt="Postman" />
+</p>
