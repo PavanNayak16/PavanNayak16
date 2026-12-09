@@ -1,3 +1,7 @@
+<h1 align="center">Hi 👋, I'm Pavan Nayak</h1>
+<h3 align="center">A passionate BCA Student, Backend Developer & Aspiring Software Engineer from India 🇮🇳</h3>
+
+---
 # 💫 About Me:
 🔭 I'm currently working on Python Practice Projects<br>👯 I'm looking to collaborate on Beginner-Friendly Open Source Projects<br>🤝 I'm looking for help with Backend Development & Logic Building<br>🌱 I'm currently learning Python Programming & GitHub<br>💬 Ask me about Python Basics & BCA Subjects<br>⚡ Fun fact: I love turning coffee and logic into clean code!<br>
 
