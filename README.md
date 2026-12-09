@@ -1,39 +1,61 @@
-<h1 align="center">Hi 👋, I'm Pavan Nayak</h1>
-<h3 align="center">A passionate BCA Student & Aspiring Backend Developer from India 🇮🇳</h3>
+<div align="center">
 
-<p align="left"> <img src="https://komarev.com" alt="PavanNayak16" /> </p>
+# Hi 👋, I'm Pavan Nayak
+### 🎓 BCA Student | 💻 Aspiring Software Engineer | 🚀 Backend Developer
 
-- 🌱 I’m currently learning **Backend Development, Python & Databases**
+[![Typing SVG](https://demolab.com)](https://git.io)
 
-- 👨‍💻 All of my projects are available at [GitHub Repositories](https://github.com)
+![Profile Views](https://komarev.com)
 
-- 💬 Ask me about **Python, HTML, CSS, and C Programming**
+</div>
 
-- 📫 How to reach me **pavannayak1087@gmail.com**
+---
 
-- ⚡ Fun fact **I love turning coffee and logic into clean backend code!**
+### 👨‍💻 About Me
+- 🎓 Pursuing **Bachelor of Computer Applications (BCA)** and building a strong programming foundation.
+- 🌱 Currently learning **Python, Backend Development & Databases**.
+- 👨‍💻 Check out my daily coding practice at **[Python Practice Projects](https://github.com)**.
+- 📫 Reach me at **pavannayak1087@gmail.com**
+- ⚡ Fun fact: *I love turning coffee and logic into clean backend code!*
 
-<h3 align="left">Connect with me:</h3>
+---
+
+### 🌐 Connect With Me
 <p align="left">
-<a href="https://instagram.com" target="blank"><img align="center" src="https://shields.io" alt="Instagram" /></a>
-<a href="https://linkedin.com" target="blank"><img align="center" src="https://shields.io" alt="LinkedIn" /></a>
-<a href="mailto:pavannayak1087@gmail.com" target="blank"><img align="center" src="https://shields.io" alt="Gmail" /></a>
+  <a href="https://instagram.com" target="blank"><img src="https://shields.io" alt="Instagram" /></a>
+  <a href="https://linkedin.com" target="blank"><img src="https://shields.io" alt="LinkedIn" /></a>
+  <a href="mailto:pavannayak1087@gmail.com" target="blank"><img src="https://shields.io" alt="Gmail" /></a>
 </p>
 
-<h3 align="left">GitHub Stats:</h3>
-<p><img align="center" src="https://herokuapp.com&" alt="PavanNayak16" /></p>
+---
 
-<h3 align="left">Languages and Tools:</h3>
+### 💻 Languages and Tools
 <p align="left">
-  <img src="https://shields.io" alt="C" />
   <img src="https://shields.io" alt="Python" />
+  <img src="https://shields.io" alt="C" />
   <img src="https://shields.io" alt="HTML5" />
   <img src="https://shields.io" alt="CSS3" />
   <img src="https://shields.io" alt="MySQL" />
-  <img src="https://shields.io" alt="Django" />
-  <img src="https://shields.io" alt="Flask" />
   <img src="https://shields.io" alt="Git" />
   <img src="https://shields.io" alt="GitHub" />
-  <img src="https://shields.io" alt="VS Code" />
-  <img src="https://shields.io" alt="Postman" />
 </p>
+
+---
+
+### 📊 GitHub Stats, Most Used Languages & Streak
+<div align="center">
+
+![GitHub Streak](https://demolab.com)
+
+![GitHub Stats](https://vercel.app)
+
+![Top Langs](https://vercel.app)
+
+</div>
+
+---
+
+### ☕ Support My Coding Journey
+If you like my projects or want to support my learning journey, feel free to buy me a coffee!
+
+<a href="https://buymeacoffee.com" target="_blank"><img src="https://buymeacoffee.com" alt="Buy Me A Coffee" style="height: 50px !important;width: 180px !important;" ></a>
