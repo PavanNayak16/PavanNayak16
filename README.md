@@ -2,8 +2,16 @@
 <h3 align="center">A passionate BCA Student, Backend Developer & Aspiring Software Engineer from India 🇮🇳</h3>
 
 
-# 💫 About Me:
-🔭 I'm currently working on Python Practice Projects<br>👯 I'm looking to collaborate on Beginner-Friendly Open Source Projects<br>🤝 I'm looking for help with Backend Development & Logic Building<br>🌱 I'm currently learning Python Programming & GitHub<br>💬 Ask me about Python Basics & BCA Subjects<br>⚡ Fun fact: I love turning coffee and logic into clean code!<br>
+### 💫 About Me:
+- 🔭 I'm currently working on **Python Practice Projects**
+- 👨‍💻 All of my projects are available on **[GitHub](https://github.com)**
+- 👯 I'm looking to collaborate on **Beginner-Friendly Open Source Projects**
+- 🤝 I'm looking for help with **Backend Development & Logic Building**
+- 🌱 I'm currently learning **Python Programming & GitHub**
+- 💬 Ask me about **Python Basics & BCA Subjects**
+- 📫 Reach out to me at **pavannayak1087@gmail.com**
+- ⚡ Fun fact: **I love turning coffee and logic into clean code!**
+
 
 
 ## 🌐 Socials:
