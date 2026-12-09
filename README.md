@@ -59,3 +59,5 @@
 If you like my projects or want to support my learning journey, feel free to buy me a coffee!
 
 <a href="https://buymeacoffee.com" target="_blank"><img src="https://buymeacoffee.com" alt="Buy Me A Coffee" style="height: 50px !important;width: 180px !important;" ></a>
+<p align="left"> <img src="https://komarev.com" alt="PavanNayak16" /> </p>
+
