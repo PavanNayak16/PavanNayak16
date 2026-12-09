@@ -1,5 +1,5 @@
 <h1 align="center">Hi 👋, I'm Pavan Nayak</h1>
-<h3 align="center">A passionate BCA Student, Backend Developer & Aspiring Software Engineer from India 🇮🇳</h3>
+<h3 align="center">A passionate Backend Developer & Aspiring Software Engineer from India 🇮🇳</h3>
 
 
 ## 💫 About Me:
