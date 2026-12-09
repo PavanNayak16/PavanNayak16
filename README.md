@@ -1,8 +1,9 @@
 <h1 align="center">Hi 👋, I'm Pavan Nayak</h1>
 <h3 align="center">A passionate BCA Student & Aspiring Software Engineer from India 🇮🇳</h3>
 
-<p align="left">
-  <img src="https://komarev.com" alt="PavanNayak16" />
+<p align="center">
+  <img src="https://shields.io" alt="Followers" />
+  <img src="https://shields.io" alt="Stars" />
 </p>
 
 - 🌱 I’m currently learning **Python Programming & Backend Fundamentals**
@@ -22,16 +23,22 @@
   <a href="mailto:pavannayak1087@gmail.com" target="blank"><img align="center" src="https://shields.io" alt="Gmail" /></a>
 </p>
 
-<h3 align="left">GitHub Stats:</h3>
-<p align="left">
-  <img src="https://herokuapp.com&" alt="PavanNayak16" />
-</p>
-
 <h3 align="left">Languages and Tools:</h3>
 <p align="left">
   <img src="https://shields.io" alt="Python" />
   <img src="https://shields.io" alt="GitHub" />
 </p>
+
+<h3 align="left">📊 GitHub Stats:</h3>
+<div align="center">
+
+![Pavan Nayak's GitHub Stats](https://vercel.app)
+
+![GitHub Streak](https://demolab.com)
+
+![Most Used Languages](https://vercel.app)
+
+</div>
 
 <h3 align="left">Support:</h3>
 <p align="left">
