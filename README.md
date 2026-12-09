@@ -19,7 +19,10 @@
 
 
 ## 💻 Tech Stack:
-![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
+![Python](https://shields.io)
+![Git](https://shields.io)
+![GitHub](https://shields.io)
+![Visual Studio Code](https://shields.io)
 
 
 ## 📊 GitHub Stats:
