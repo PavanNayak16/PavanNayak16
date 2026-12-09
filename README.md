@@ -2,7 +2,7 @@
 <h3 align="center">A passionate BCA Student, Backend Developer & Aspiring Software Engineer from India 🇮🇳</h3>
 
 
-### 💫 About Me:
+## 💫 About Me:
 - 🔭 I'm currently working on **Python Practice Projects**
 - 👨‍💻 All of my projects are available on **[GitHub](https://github.com)**
 - 👯 I'm looking to collaborate on **Beginner-Friendly Open Source Projects**
