@@ -4,12 +4,19 @@
 
 ## 💫 About Me:
 - 🔭 I'm currently working on **Python Practice Projects**
+
 - 👨‍💻 All of my projects are available on **[GitHub](https://github.com)**
+  
 - 👯 I'm looking to collaborate on **Beginner-Friendly Open Source Projects**
+  
 - 🤝 I'm looking for help with **Backend Development & Logic Building**
+  
 - 🌱 I'm currently learning **Python Programming & GitHub**
+  
 - 💬 Ask me about **Python Basics & BCA Subjects**
+  
 - 📫 Reach out to me at **pavannayak1087@gmail.com**
+  
 - ⚡ Fun fact: **I love turning coffee and logic into clean code!**
 
 
@@ -27,13 +34,5 @@
 ![](https://streak-stats.demolab.com/?user=pavannayak16&theme=dark&hide_border=false)<br/>
 ![](https://github-readme-stats.shion.dev/api/top-langs/?username=pavannayak16&theme=dark&hide_border=false&include_all_commits=true&count_private=true&layout=compact)
 
-## 🔝 Top Contributed Repo
-![](https://github-contributor-stats.vercel.app/api?username=PavanNayak16&limit=5&theme=codeSTACKr&combine_all_yearly_contributions=true)
-
-[![](https://komarev.com/ghpvc/?username=PavanNayak16&icon=7&color=blue)](https://visitcount.itsvg.in)
-
- ## 💰 You can support me by Donating
+ ## 💰 Supports:
   [![BuyMeACoffee](https://img.shields.io/badge/Buy%20Me%20a%20Coffee-ffdd00?style=for-the-badge&logo=buy-me-a-coffee&logoColor=black)](https://buymeacoffee.com/pavannayak16) 
-
-  
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
